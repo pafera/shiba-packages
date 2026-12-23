@@ -56,17 +56,28 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: site
+          persist-credentials: false
+      - name: Fetch what was packed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY" -n github-pages -D "$RUNNER_TEMP/packed"
+      - name: Copy it in
+        run: |
+          new="$RUNNER_TEMP/new"
+          mkdir "$new"
+          tar -xf "$RUNNER_TEMP/packed/artifact.tar" -C "$new"
+          odd=$(find "$new" \( ! -type f ! -type d \) -o -name '.git*' ! -name .gitkeep)
+          [ -z "$odd" ] || { echo "refused: $odd"; exit 1; }
+          cp -R "$new/index.json" "$new/index" "$new/packages" "$new/owners" .
       - name: Save the site
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh run download "$GITHUB_RUN_ID" -n github-pages -D "$RUNNER_TEMP/site"
-          tar -xf "$RUNNER_TEMP/site/artifact.tar"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -qm "Publish packages"
-          git push -q origin site
+          git -c credential.helper='!gh auth git-credential' push -q origin site
 
   deploy:
     needs: save
