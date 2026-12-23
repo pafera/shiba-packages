@@ -1,0 +1,3 @@
+source = "https://github.com/pafera/shibalang"
+commit = "2ed2f2016f795d55315c675b2538b91167016c79"
+path = "packages/webview"
