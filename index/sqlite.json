@@ -1,0 +1,11 @@
+{
+  "name": "sqlite",
+  "description": "A safe binding to the system libsqlite3",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:ce39dd7fa6cb2c51a1da6fcc71bbb060ca8e7e9ae5b83ef8de01d7964c86b82e",
+      "yanked": false
+    }
+  ]
+}

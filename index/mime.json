@@ -1,0 +1,11 @@
+{
+  "name": "mime",
+  "description": "MIME types by file extension, as mime_guess answers them",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:285893e5ac9cf23d841a16c740b5db15083b8f7c050ac0a9bbc3063d5855e6b7",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "brotli",
+  "description": "A brotli (RFC 7932) encoder, in pure shiba",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:8bd3906fb4776f92c1e43b8ba162b0e80059abc51e5a933c95e26b6e049361b4",
+      "yanked": false
+    }
+  ]
+}

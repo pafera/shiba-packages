@@ -1,0 +1,11 @@
+{
+  "name": "csv",
+  "description": "RFC 4180 CSV parsing and writing: quoted fields, doubled quotes, embedded newlines, header lookup",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:95cad65aa7a9a0bf7476666de28a26bbfa1687f5838bc5d7ebbc531400de4ac0",
+      "yanked": false
+    }
+  ]
+}

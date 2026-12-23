@@ -1,0 +1,11 @@
+{
+  "name": "digest",
+  "description": "SHA-1, SHA-256, SHA-512, HMAC, SipHash and a constant-time compare",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:e581b890109e131c4c63e2dbf5efa80079c6a78c715df10ceb23106e5d45b5e8",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "html2text",
+  "description": "HTML to wrapped plain text, matching the html2text 0.16.7 crate (no css features)",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:9054dd468802456db239b49d943be09e8f384f1cf8079fd267b733532a528920",
+      "yanked": false
+    }
+  ]
+}

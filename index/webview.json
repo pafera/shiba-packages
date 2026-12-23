@@ -1,0 +1,11 @@
+{
+  "name": "webview",
+  "description": "a native window with the system web view in it, driven from plain C: AppKit and WebKit on macOS, WebView2 on Windows",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:7381f63263d827c0ec9b1c8cf8091613101bb07a1f5dc59bc7cfe76a87d2734a",
+      "yanked": false
+    }
+  ]
+}

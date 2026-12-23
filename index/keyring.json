@@ -1,0 +1,11 @@
+{
+  "name": "keyring",
+  "description": "system keychain access (macOS Keychain, libsecret, Windows Credential Manager), plus a memory backend",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:e333cfeb9ff4a04fab1e06bbf83b15fe42f9a7e66601068d45eb61b9468acfed",
+      "yanked": false
+    }
+  ]
+}

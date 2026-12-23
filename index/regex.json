@@ -1,0 +1,11 @@
+{
+  "name": "regex",
+  "description": "linear-time regular expressions",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:836124cf26820a519334ae9d67fb347eee8275ba3fa1d87c2d86241610397f22",
+      "yanked": false
+    }
+  ]
+}

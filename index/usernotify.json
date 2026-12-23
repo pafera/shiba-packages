@@ -1,0 +1,11 @@
+{
+  "name": "usernotify",
+  "description": "macOS user notifications with action buttons, driven through the Objective-C runtime from plain C",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:9b1ac3bdbcf78d3b3994394a94d091d7a86417d5578c41a86ea9bf151a5a50ac",
+      "yanked": false
+    }
+  ]
+}

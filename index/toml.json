@@ -1,0 +1,11 @@
+{
+  "name": "toml",
+  "description": "TOML 1.1 parser, typed reader, pretty writer and lossless editor",
+  "versions": [
+    {
+      "version": "0.2.0",
+      "checksum": "sha256:af8693919996bc103c18fa8e6bca8c2aebf3bbe6d81c9e7a1776f37207e8ff74",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "log",
+  "description": "leveled logging to any std::io::Write sink: levels, timestamped lines, target prefixes",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:6e2e5a7c71b07a9367b6a9642aae6c13a2dda4d1c031c1073c1b63c8e9da2474",
+      "yanked": false
+    }
+  ]
+}

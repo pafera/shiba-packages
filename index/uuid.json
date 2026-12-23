@@ -1,0 +1,11 @@
+{
+  "name": "uuid",
+  "description": "UUID parse and format, nil UUID, and random version-4 generation from the OS CSPRNG",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:aa279b562f895e8e9a2377f4659b9e63b395798d11f38a1155756493878b276e",
+      "yanked": false
+    }
+  ]
+}

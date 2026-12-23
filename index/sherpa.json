@@ -1,0 +1,11 @@
+{
+  "name": "sherpa",
+  "description": "sherpa-onnx offline recognizer (pinned 2.0.4 C API) loaded lazily with dlopen",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:68f3519f3c06edb63da91210b56c61240b89abb07d31350a5c23ca34364c0901",
+      "yanked": false
+    }
+  ]
+}

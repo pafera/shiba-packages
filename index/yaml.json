@@ -1,0 +1,11 @@
+{
+  "name": "yaml",
+  "description": "focused YAML subset: nested maps, sequences, scalars, comments, quoted strings, and an emitter",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:86e4bbcfc3420d1ad675b8cac9a62710ac7c79987f62c956cc016d217bbffcc3",
+      "yanked": false
+    }
+  ]
+}

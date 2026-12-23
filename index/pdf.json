@@ -1,0 +1,11 @@
+{
+  "name": "pdf",
+  "description": "PDF reading and text extraction matching the Rust lopdf and pdf-extract crates",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:8171ef2a3843f22de2ca98ea8482997f4c896c56fc0cc654be8ecb3ec1ecd2c7",
+      "yanked": false
+    }
+  ]
+}

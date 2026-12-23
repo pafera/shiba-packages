@@ -1,0 +1,11 @@
+{
+  "name": "vt",
+  "description": "a VT100 terminal stream parser: bytes in, the rendered screen out, matching the vt100 0.15.2 crate",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:5a59c9603b020dfe424ab7c778fe9fef04fd28662e997b4c1c5380fccfb38901",
+      "yanked": false
+    }
+  ]
+}

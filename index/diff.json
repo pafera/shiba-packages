@@ -1,0 +1,11 @@
+{
+  "name": "diff",
+  "description": "line and character diffs matching the similar crate (Myers, unified output)",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:996fc4ffd5239d26bc12e491c85bfc4a619fbd123f84cab12bc449a550311b03",
+      "yanked": false
+    }
+  ]
+}

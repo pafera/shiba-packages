@@ -1,0 +1,11 @@
+{
+  "name": "cli",
+  "description": "table-driven command-line argument parsing, clap-compatible errors and help",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:7aad29843a7188fc430e9b2ccbbac85b8f38d12e1e467747d7315b1bdbf1940c",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "exif",
+  "description": "EXIF metadata from JPEG and TIFF: orientation, date taken, GPS",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:91d0e99ab8250e9553ebcb6dd8d3257ac60dd5e9d4edba1c7b3597aa850a7bfb",
+      "yanked": false
+    }
+  ]
+}

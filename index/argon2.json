@@ -1,0 +1,11 @@
+{
+  "name": "argon2",
+  "description": "Argon2 password hashing with BLAKE2b, in pure shiba",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:fffd74680530b0f97d3039b88ffa5f10dd5270ad080d0596a7e055bb0736b613",
+      "yanked": false
+    }
+  ]
+}

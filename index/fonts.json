@@ -1,0 +1,11 @@
+{
+  "name": "fonts",
+  "description": "Installed font families and monospace families on macOS (AppKit NSFontManager), dlopen'ed lazily",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:2474d2bdca9e5964fdfc7aa5c236ff92ba69fa7598feafde8835645983b879c6",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "audio",
+  "description": "MP3 decoding, playback and microphone capture through vendored miniaudio",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:e8dc256f4f00a8edaaf1294a13b3f6707e387575271929e7701775a084e96988",
+      "yanked": false
+    }
+  ]
+}

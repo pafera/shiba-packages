@@ -1,0 +1,11 @@
+{
+  "name": "url",
+  "description": "URL parsing, percent encoding, query pairs and relative reference resolution",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:9e1bc3db64f7d470e64c49843918060696719e909e2cf80070f5c5831eb8bedf",
+      "yanked": false
+    }
+  ]
+}

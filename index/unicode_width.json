@@ -1,0 +1,11 @@
+{
+  "name": "unicode_width",
+  "description": "display width of chars and strings matching the unicode-width 0.2.0 crate (cjk feature on)",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:6d3561e103838408c563de7f4e81bb528079f1d07dd177e99a5a27c5a1c2eb61",
+      "yanked": false
+    }
+  ]
+}

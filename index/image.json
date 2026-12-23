@@ -1,0 +1,11 @@
+{
+  "name": "image",
+  "description": "image decoding and resizing matching the Rust image crate: PNG, JPEG, GIF, BMP and WebP",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:43413f8ec4ddb95ce4b33a6d262221a59bc9fe77fcf98aaa5ffb6f7886915bbc",
+      "yanked": false
+    }
+  ]
+}

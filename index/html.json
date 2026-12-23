@@ -1,0 +1,11 @@
+{
+  "name": "html",
+  "description": "HTML5 tokenizer and tree builder matching html5ever 0.38",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:ca6219d0d8c2e1895cfb9f53175340968197c1e5bc5e974c6c4b0e936659cbcd",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "natsort",
+  "description": "natural (numeric-aware) string order, folded like lexical-sort",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:eaf5ca0495a769c05f39917cbf2300da4e777c0ed60f076568c8e69163f253e5",
+      "yanked": false
+    }
+  ]
+}

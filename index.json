@@ -1,3 +1,174 @@
 {
-  "packages": []
+  "packages": [
+    {
+      "name": "aead",
+      "description": "AES-256-GCM and encrypted cookies",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "argon2",
+      "description": "Argon2 password hashing with BLAKE2b, in pure shiba",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "audio",
+      "description": "MP3 decoding, playback and microphone capture through vendored miniaudio",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "brotli",
+      "description": "A brotli (RFC 7932) encoder, in pure shiba",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "cli",
+      "description": "table-driven command-line argument parsing, clap-compatible errors and help",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "csv",
+      "description": "RFC 4180 CSV parsing and writing: quoted fields, doubled quotes, embedded newlines, header lookup",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "diff",
+      "description": "line and character diffs matching the similar crate (Myers, unified output)",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "digest",
+      "description": "SHA-1, SHA-256, SHA-512, HMAC, SipHash and a constant-time compare",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "exif",
+      "description": "EXIF metadata from JPEG and TIFF: orientation, date taken, GPS",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "flate",
+      "description": "DEFLATE, zlib, gzip, zip and tar, in pure shiba",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "fonts",
+      "description": "Installed font families and monospace families on macOS (AppKit NSFontManager), dlopen'ed lazily",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "html",
+      "description": "HTML5 tokenizer and tree builder matching html5ever 0.38",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "html2text",
+      "description": "HTML to wrapped plain text, matching the html2text 0.16.7 crate (no css features)",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "http",
+      "description": "a blocking HTTP/1.1 client and server, with server-sent events and WebSockets",
+      "latest": "0.3.1"
+    },
+    {
+      "name": "image",
+      "description": "image decoding and resizing matching the Rust image crate: PNG, JPEG, GIF, BMP and WebP",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "keyring",
+      "description": "system keychain access (macOS Keychain, libsecret, Windows Credential Manager), plus a memory backend",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "log",
+      "description": "leveled logging to any std::io::Write sink: levels, timestamped lines, target prefixes",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "mime",
+      "description": "MIME types by file extension, as mime_guess answers them",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "natsort",
+      "description": "natural (numeric-aware) string order, folded like lexical-sort",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "pdf",
+      "description": "PDF reading and text extraction matching the Rust lopdf and pdf-extract crates",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "regex",
+      "description": "linear-time regular expressions",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "sherpa",
+      "description": "sherpa-onnx offline recognizer (pinned 2.0.4 C API) loaded lazily with dlopen",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "sqlite",
+      "description": "A safe binding to the system libsqlite3",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "term",
+      "description": "terminal user interfaces: styled text, layout, widgets, input and minimal redraws",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "tls",
+      "description": "TLS client and server streams over OpenSSL 3",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "toml",
+      "description": "TOML 1.1 parser, typed reader, pretty writer and lossless editor",
+      "latest": "0.2.0"
+    },
+    {
+      "name": "unicode_width",
+      "description": "display width of chars and strings matching the unicode-width 0.2.0 crate (cjk feature on)",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "url",
+      "description": "URL parsing, percent encoding, query pairs and relative reference resolution",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "usernotify",
+      "description": "macOS user notifications with action buttons, driven through the Objective-C runtime from plain C",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "uuid",
+      "description": "UUID parse and format, nil UUID, and random version-4 generation from the OS CSPRNG",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "vt",
+      "description": "a VT100 terminal stream parser: bytes in, the rendered screen out, matching the vt100 0.15.2 crate",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "webp",
+      "description": "lossy WebP encoder: vendored libwebp 1.3.1, byte-identical to the Rust webp 0.3.1 crate",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "webview",
+      "description": "a native window with the system web view in it, driven from plain C: AppKit and WebKit on macOS, WebView2 on Windows",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "yaml",
+      "description": "focused YAML subset: nested maps, sequences, scalars, comments, quoted strings, and an emitter",
+      "latest": "0.1.0"
+    }
+  ]
 }

@@ -1,0 +1,11 @@
+{
+  "name": "flate",
+  "description": "DEFLATE, zlib, gzip, zip and tar, in pure shiba",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:ee666c4c8f1271c60c51f111b2632c7e613a3b46c2418b5d2cb6bae1f6b27299",
+      "yanked": false
+    }
+  ]
+}

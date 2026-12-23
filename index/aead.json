@@ -1,0 +1,11 @@
+{
+  "name": "aead",
+  "description": "AES-256-GCM and encrypted cookies",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:3bf44096a1b05640a9694ac7103dabff87213bde59bd45a4e0dd681c2099e537",
+      "yanked": false
+    }
+  ]
+}

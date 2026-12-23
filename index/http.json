@@ -1,0 +1,11 @@
+{
+  "name": "http",
+  "description": "a blocking HTTP/1.1 client and server, with server-sent events and WebSockets",
+  "versions": [
+    {
+      "version": "0.3.1",
+      "checksum": "sha256:fc2a5bcd7d9f9c1b1478411de24bb451fe8ec53d624b9b9d8f1310174e4f00a0",
+      "yanked": false
+    }
+  ]
+}

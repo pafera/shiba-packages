@@ -1,0 +1,11 @@
+{
+  "name": "webp",
+  "description": "lossy WebP encoder: vendored libwebp 1.3.1, byte-identical to the Rust webp 0.3.1 crate",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:9a0ace30e8463955573b773151d3243913bf3b08551974d9a7fb2326970b6a77",
+      "yanked": false
+    }
+  ]
+}

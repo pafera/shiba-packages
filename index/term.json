@@ -1,0 +1,11 @@
+{
+  "name": "term",
+  "description": "terminal user interfaces: styled text, layout, widgets, input and minimal redraws",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:3645c10f05cc35a29c844c393d098aa6e1a14612b3ab8891682f272a336d8fe4",
+      "yanked": false
+    }
+  ]
+}
