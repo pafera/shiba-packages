@@ -103,7 +103,17 @@ def fetch(entry, into):
     root = (Path(into) / entry["path"]).resolve()
     if not root.is_relative_to(Path(into).resolve()) or not (root / "shiba.toml").is_file():
         raise Refused(f"`{entry['path']}` holds no shiba.toml")
+    refuse_links(root)
     return root
+
+
+def refuse_links(root):
+    """A link could name a file of this machine, which packing would then copy."""
+    for folder, folders, files in os.walk(root):
+        for name in folders + files:
+            path = Path(folder) / name
+            if path.is_symlink():
+                raise Refused(f"`{path.relative_to(root)}` is a symbolic link")
 
 
 def check_manifest(root, name, version):
@@ -198,15 +208,22 @@ def owner_ids(name):
     return {owner["id"] for owner in json.loads(text)}
 
 
-def reviewless(pull, files, ids_of):
+def reviewless(pull, files, ids_of, pusher):
     """Why `pull` needs a person, or None: one version file, by its package's owner."""
     if len(files) != 1:
         return "it changes more than one file"
     match = FILE.fullmatch(files[0]["filename"])
     if not match or files[0]["status"] not in ("added", "modified"):
         return "it changes something other than a version file"
-    if pull["user"]["id"] not in ids_of(match[1]):
+    owners = ids_of(match[1])
+    if pull["user"]["id"] not in owners:
         return f"{pull['user']['login']} does not own `{match[1]}`"
+    # Others may be able to push to the branch of an owner's pull request.
+    fork = pull["head"]["repo"]
+    if not fork or fork["owner"]["id"] != pull["user"]["id"]:
+        return "its branch is not in its author's repository"
+    if pusher not in owners:
+        return f"the last push was not by an owner of `{match[1]}`"
     return None
 
 
@@ -221,7 +238,9 @@ def merge():
         print(f"{len(pulls)} open pull requests at {head}: nothing to merge")
         return
     number = pulls[0]["number"]
-    if why := reviewless(pulls[0], api(f"pulls/{number}/files?per_page=100"), owner_ids):
+    # The files of `head`, not of the pull request, whose branch may move.
+    files = api(f"compare/main...{head}")["files"]
+    if why := reviewless(pulls[0], files, owner_ids, int(os.environ["PUSHER_ID"])):
         print(f"#{number} needs a review: {why}")
         return
     # `sha`: refused if the branch has moved since the checks ran.

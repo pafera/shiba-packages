@@ -1,4 +1,6 @@
+import tempfile
 import unittest
+from pathlib import Path
 
 import registry
 from registry import FILE, Refused, owners_of, parse, reviewless
@@ -43,10 +45,24 @@ class Entries(unittest.TestCase):
             registry.check_name("leftpad", ["left_pad"])
 
 
+class Links(unittest.TestCase):
+    def test_a_link_is_refused(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "src").mkdir()
+            registry.refuse_links(root)
+            for link in (root / "tests", root / "src/a.shiba"):
+                link.symlink_to("/etc")
+                with self.assertRaises(Refused):
+                    registry.refuse_links(root)
+                link.unlink()
+
+
 class Merging(unittest.TestCase):
-    def why(self, user=ANN, files=None, owners=(1,)):
+    def why(self, user=ANN, files=None, owners=(1,), pusher=1, fork=None):
         files = files or [{"filename": "packages/a/1.0.0.toml", "status": "added"}]
-        return reviewless({"user": user}, files, lambda name: set(owners))
+        pull = {"user": user, "head": {"repo": {"owner": fork or user}}}
+        return reviewless(pull, files, lambda name: set(owners), pusher)
 
     def test_only_an_owner_of_the_package(self):
         self.assertIsNone(self.why())
@@ -54,6 +70,11 @@ class Merging(unittest.TestCase):
         self.assertIn("does not own", self.why(owners=()))
         # Someone who took over an owner's old name has another id.
         self.assertIn("does not own", self.why({"login": "ann", "id": 9}))
+
+    def test_only_an_owner_may_have_pushed(self):
+        self.assertIn("last push", self.why(pusher=2))
+        self.assertIn("author's repository", self.why(fork=BOB))
+        self.assertIsNone(self.why(owners=(1, 2), pusher=2))
 
     def test_only_one_version_file(self):
         version = {"filename": "packages/a/1.0.0.toml", "status": "added"}
