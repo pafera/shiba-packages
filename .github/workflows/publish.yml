@@ -1,0 +1,67 @@
+name: publish
+
+# Packs merged versions into the `site` branch and serves it. It reads package
+# files but never runs them.
+on:
+  push:
+    branches: [main]
+    paths: ["packages/**"]
+  workflow_dispatch:
+
+concurrency: publish
+
+permissions: {}
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: site
+          path: site
+      - uses: ./.github/actions/shibac
+      - name: Pack new versions
+        id: pack
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/registry.py publish site
+      # What did pack is published even when one package failed.
+      - name: Save the site
+        run: |
+          cd site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -qm "Publish packages"
+          git push -q origin site
+      - run: mkdir -p out && cp -R site/index.json site/index site/packages site/owners out/
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: out
+      - if: steps.pack.outcome == 'failure'
+        run: exit 1
+
+  deploy:
+    needs: pack
+    # With no artifact, this job fails: nothing changes.
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

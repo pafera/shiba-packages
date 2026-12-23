@@ -1,0 +1,31 @@
+name: check
+
+# Builds and runs submitted code: a read-only token, and no secrets.
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths-ignore: ["packages/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test the scripts
+        run: python3 -m unittest discover -s scripts
+      - if: github.event_name == 'pull_request'
+        uses: ./.github/actions/shibac
+      - name: Check the packages
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: python3 scripts/registry.py check "$BASE"

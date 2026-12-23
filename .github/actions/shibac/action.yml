@@ -1,0 +1,40 @@
+name: shibac
+description: Put a pinned shibac on PATH
+runs:
+  using: composite
+  steps:
+    - name: Read the pinned version
+      id: pin
+      shell: bash
+      run: echo "commit=$(cat .shibac-commit)" >> "$GITHUB_OUTPUT"
+    # `build.shiba` runs under `bwrap`, which needs user namespaces.
+    - name: Install system packages
+      shell: bash
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y bubblewrap libssl-dev libsqlite3-dev pkg-config
+        sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+    - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+      id: cache
+      with:
+        path: ~/shibac
+        key: shibac-${{ runner.os }}-${{ steps.pin.outputs.commit }}
+    - name: Build shibac
+      if: steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      env:
+        COMMIT: ${{ steps.pin.outputs.commit }}
+      run: |
+        git init -q "$RUNNER_TEMP/shibalang"
+        cd "$RUNNER_TEMP/shibalang"
+        git fetch -q --depth 1 https://github.com/pafera/shibalang.git "$COMMIT"
+        git checkout -q FETCH_HEAD
+        cargo build --release --locked -p shibac --no-default-features
+        mkdir -p ~/shibac
+        cp target/release/shibac ~/shibac/
+        cp "$(ls -t target/release/build/shiba_link-*/out/libshiba_rt.a | head -1)" ~/shibac/
+        cp -R std ~/shibac/std
+    - shell: bash
+      run: |
+        echo "$HOME/shibac" >> "$GITHUB_PATH"
+        ~/shibac/shibac version
