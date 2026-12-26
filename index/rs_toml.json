@@ -1,0 +1,11 @@
+{
+  "name": "rs_toml",
+  "description": "the API of the Rust crate toml 1, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:9ba1fa93578e9e44a1c72bfb115f390bb107c97217a5158571f802c7489531e1",
+      "yanked": false
+    }
+  ]
+}

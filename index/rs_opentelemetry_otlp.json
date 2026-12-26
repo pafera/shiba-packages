@@ -1,0 +1,11 @@
+{
+  "name": "rs_opentelemetry_otlp",
+  "description": "span export over HTTP with the API of the Rust crate opentelemetry-otlp 0.31, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:497dedc9ea804ffffb933b1265cb28186f4d19240c9953af789672bc6037d4b8",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rs_ammonia",
+  "description": "an HTML filter with the API of the Rust crate ammonia 4, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:556c78363891fb7e75def2984b7c73ebc20dbc61c5264715089c0db3ad4e7061",
+      "yanked": false
+    }
+  ]
+}

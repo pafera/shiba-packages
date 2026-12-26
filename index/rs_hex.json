@@ -1,0 +1,11 @@
+{
+  "name": "rs_hex",
+  "description": "hexadecimal text with the API of the Rust crate hex, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:eafbb63f68ecbdd6fe2e9dd1dd1cf568a0172fe1f9165424443881670bdfc184",
+      "yanked": false
+    }
+  ]
+}

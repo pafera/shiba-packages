@@ -1,0 +1,11 @@
+{
+  "name": "rs_tokio_stream",
+  "description": "the API of the Rust crate tokio-stream 0.1, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:b5551108521381e2f25395d39ff705d3804b5e1efa8f667842e0f1144caf86d6",
+      "yanked": false
+    }
+  ]
+}

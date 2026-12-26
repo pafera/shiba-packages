@@ -1,0 +1,11 @@
+{
+  "name": "rs_tracing_subscriber",
+  "description": "the text output of the Rust crate tracing-subscriber 0.3, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:47bdf159d593b2160b854b20f60b54441fe58c94e536b48effe1750986ba1dc8",
+      "yanked": false
+    }
+  ]
+}

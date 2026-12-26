@@ -1,0 +1,11 @@
+{
+  "name": "rs_sqlparser",
+  "description": "the Rust crate sqlparser, converted, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:825b369f5b7a0b08b5b09b672714df997dc34f77722992a608162109758df435",
+      "yanked": false
+    }
+  ]
+}

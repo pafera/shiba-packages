@@ -1,0 +1,11 @@
+{
+  "name": "rs_argon2",
+  "description": "the Rust crate argon2 with password_hash, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:c17c64e7b27d5d10652bbcc9f0cd88e8d4ac550c088c92d57143fa263df4bb4e",
+      "yanked": false
+    }
+  ]
+}

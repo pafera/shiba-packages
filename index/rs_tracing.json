@@ -1,0 +1,11 @@
+{
+  "name": "rs_tracing",
+  "description": "events and levels of the Rust crate tracing 0.1, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:ab3adaf4edfdc274c64fe305eb952ca407b7734729f4846d0bf9ab55426469e0",
+      "yanked": false
+    }
+  ]
+}

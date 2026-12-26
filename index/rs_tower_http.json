@@ -1,0 +1,11 @@
+{
+  "name": "rs_tower_http",
+  "description": "the API of the Rust crate tower-http 0.6 on threads, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:63878287edfbb995a7a8bc466019d8f6a62542ef35e1a534b4ca811c62b9bb56",
+      "yanked": false
+    }
+  ]
+}

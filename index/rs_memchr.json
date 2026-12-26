@@ -1,0 +1,11 @@
+{
+  "name": "rs_memchr",
+  "description": "byte and substring search with the API of the Rust crate memchr, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:540257f223411db697825f8ef716289c625cc0a1fca34cf80ae33a88f8ca7855",
+      "yanked": false
+    }
+  ]
+}

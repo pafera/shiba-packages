@@ -1,0 +1,11 @@
+{
+  "name": "rs_scopeguard",
+  "description": "code that runs at the end of a scope, with the API of the Rust crate scopeguard, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:f0a267a03f58db76bd1ceee7ea23837bddf3fadcf5e89bebc1ef4c8aab8c8283",
+      "yanked": false
+    }
+  ]
+}

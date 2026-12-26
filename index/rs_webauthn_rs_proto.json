@@ -1,0 +1,11 @@
+{
+  "name": "rs_webauthn_rs_proto",
+  "description": "the API of the Rust crate webauthn-rs-proto 0.5, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:888207686ac250656f5c68f3d9161183c9e5666a0075fe27e8f16fa8a3e54ef7",
+      "yanked": false
+    }
+  ]
+}

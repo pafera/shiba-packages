@@ -1,0 +1,11 @@
+{
+  "name": "rs_bytes",
+  "description": "the API of the Rust crate bytes 1, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:0acff2228854e790d5a9d64ea00950645d7aefed628329dfbb63e6725d041cf0",
+      "yanked": false
+    }
+  ]
+}

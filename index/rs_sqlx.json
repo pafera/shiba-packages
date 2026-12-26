@@ -1,0 +1,11 @@
+{
+  "name": "rs_sqlx",
+  "description": "the PostgreSQL side of the Rust crate sqlx 0.9, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:eebbe208a0dbf2b0537f8b16dff307987e280f2a90c0d77df77377e22e4d1074",
+      "yanked": false
+    }
+  ]
+}

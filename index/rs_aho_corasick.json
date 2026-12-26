@@ -1,0 +1,11 @@
+{
+  "name": "rs_aho_corasick",
+  "description": "finding many strings at once with the API of the Rust crate aho-corasick, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:7114a6d4b35651c849c317a930e85ea774ea6e32b578c3d39151c6bea57cfbe4",
+      "yanked": false
+    }
+  ]
+}

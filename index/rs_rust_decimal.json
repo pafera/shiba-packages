@@ -1,0 +1,11 @@
+{
+  "name": "rs_rust_decimal",
+  "description": "the Rust crate rust_decimal, converted, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:d1d8ebf2317a4a9a4b460df3594c55f70c1fb89a9974f499d52f35dd3f41be90",
+      "yanked": false
+    }
+  ]
+}

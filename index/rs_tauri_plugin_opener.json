@@ -1,0 +1,11 @@
+{
+  "name": "rs_tauri_plugin_opener",
+  "description": "the API of the Rust crate tauri-plugin-opener: open a URL or a file in its own program",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:e8e0f53a89963ac0f67e2a0d79f8e9c9f02f8a509c8cd3a2b98c3efc4b2190f8",
+      "yanked": false
+    }
+  ]
+}

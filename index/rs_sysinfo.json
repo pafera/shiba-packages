@@ -1,0 +1,11 @@
+{
+  "name": "rs_sysinfo",
+  "description": "processes and the system, with the API of the Rust crate sysinfo, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:8d28693bcaae309ba647533c8e4d70e0da2dd2833197c7889801e7a00f53f5e1",
+      "yanked": false
+    }
+  ]
+}

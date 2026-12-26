@@ -1,0 +1,11 @@
+{
+  "name": "rs_zip",
+  "description": "ZIP archives with the API of the Rust crate zip, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.2.0",
+      "checksum": "sha256:f164c8a1b7010fabac46b96b581d2ded02c9f0277cde70344f349a0004a304f1",
+      "yanked": false
+    }
+  ]
+}

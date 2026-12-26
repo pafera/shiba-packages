@@ -1,0 +1,11 @@
+{
+  "name": "rs_tauri_specta",
+  "description": "the API of the Rust crate tauri-specta that a running program uses, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:998e1b1157f99b3ecdd78800cbe6d7a71584ce8553149b081253ba0a9027032b",
+      "yanked": false
+    }
+  ]
+}

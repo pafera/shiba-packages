@@ -1,0 +1,11 @@
+{
+  "name": "rs_tower",
+  "description": "the API of the Rust crate tower 0.5 on threads, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:00596d86c49fc801b61c83ff8ba93bd781f7d0dc6ab169799befda66757ee868",
+      "yanked": false
+    }
+  ]
+}

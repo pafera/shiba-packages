@@ -1,0 +1,11 @@
+{
+  "name": "rs_webauthn_rs_core",
+  "description": "the part of the Rust crate webauthn-rs-core 0.5 that passkeys need, over OpenSSL 3, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:d4a2663a0618efbed582b351c10c20c470215790e936b44446c7b7e1a55df848",
+      "yanked": false
+    }
+  ]
+}

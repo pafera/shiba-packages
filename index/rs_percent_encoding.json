@@ -1,0 +1,11 @@
+{
+  "name": "rs_percent_encoding",
+  "description": "the Rust crate percent-encoding, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:67cd35c1b9b4f7bbe06b9cfb71fadaf3bfb329922329336a5a9a7d18524f21cf",
+      "yanked": false
+    }
+  ]
+}

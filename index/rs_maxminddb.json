@@ -1,0 +1,11 @@
+{
+  "name": "rs_maxminddb",
+  "description": "MaxMind DB files (GeoIP2, GeoLite2) with the API of the Rust crate maxminddb, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:1b294b59bba1450c504c92550fcaf7b6bd29916474ceaa8dd55fa92e58bcebee",
+      "yanked": false
+    }
+  ]
+}

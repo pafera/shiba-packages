@@ -1,0 +1,11 @@
+{
+  "name": "rs_chrono_tz",
+  "description": "the zones of the tz database with the API of the Rust crate chrono-tz, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:7b40a63718fceba3a8a88f94f5d259d0e67bba2ab92229cbbb4822efd3d3e230",
+      "yanked": false
+    }
+  ]
+}

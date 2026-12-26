@@ -1,0 +1,11 @@
+{
+  "name": "rs_pulldown_cmark",
+  "description": "the Rust crate pulldown-cmark, converted, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:e9abd4ebb67811b6109e0db3a63ff327bb0d90004961056ae0dab1d07987b653",
+      "yanked": false
+    }
+  ]
+}

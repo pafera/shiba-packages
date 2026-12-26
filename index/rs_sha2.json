@@ -1,0 +1,11 @@
+{
+  "name": "rs_sha2",
+  "description": "SHA-256 and SHA-512 with the API of the Rust crate sha2, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:04cacaf9b8dcd4b8871f2879227f0d786336c14ac98c4cf1888aa2642015478a",
+      "yanked": false
+    }
+  ]
+}

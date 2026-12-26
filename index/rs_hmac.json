@@ -1,0 +1,11 @@
+{
+  "name": "rs_hmac",
+  "description": "HMAC with the API of the Rust crate hmac, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:d0709fbf509d08f614b754ee09c4515d7de2a34d0e9a9647ca1046f0ab0ba8f9",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rs_futures",
+  "description": "the API of the Rust crate futures 0.3 on threads, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:c2cfbd405ed2cdabe2c945ace7ea20dacd6775b6c55e1492b3522e4aab157d44",
+      "yanked": false
+    }
+  ]
+}

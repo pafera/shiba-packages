@@ -1,0 +1,11 @@
+{
+  "name": "rs_chacha20poly1305",
+  "description": "the API of the Rust crate chacha20poly1305, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:21360e9dd773f0f87d0960b612e292877aa9ba8958cdf96fd62a9f9c4cb7229b",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rs_apple_native_keyring_store",
+  "description": "the keychain store of the Rust crate apple-native-keyring-store 1, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:211cc6b67a32d3362e1768341afe53f762c94a2145ed961fce9f6ce3bce48eea",
+      "yanked": false
+    }
+  ]
+}

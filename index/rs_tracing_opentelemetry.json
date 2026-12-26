@@ -1,0 +1,11 @@
+{
+  "name": "rs_tracing_opentelemetry",
+  "description": "the layer of the Rust crate tracing-opentelemetry 0.32, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:5edf56ee239284ca9220078bdd6c4bf0164d820fb7e1010bd1eeff0b35aa2d93",
+      "yanked": false
+    }
+  ]
+}

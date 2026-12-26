@@ -1,0 +1,11 @@
+{
+  "name": "rs_ipnetwork",
+  "description": "IP networks with the API of the Rust crate ipnetwork, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:6e90f699baf35c2ebbbb57f795ba1bcc438bd3479fefff96740d169e2e6ff444",
+      "yanked": false
+    }
+  ]
+}

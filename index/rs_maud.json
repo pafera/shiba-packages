@@ -1,0 +1,11 @@
+{
+  "name": "rs_maud",
+  "description": "the API of the Rust crate maud 0.27, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:16e024b16813cce1690a70ba863dfd6b5aa828037a3ab0e723d7000ab0d146c3",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rs_tungstenite",
+  "description": "the API of the Rust crate tungstenite 0.27, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:b6aa4ed13f2d91b026e4b00bd44360fa67cf5bb1ce2d424072111fa3db8f7e2d",
+      "yanked": false
+    }
+  ]
+}

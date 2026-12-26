@@ -1,0 +1,11 @@
+{
+  "name": "rs_stripe_webhook",
+  "description": "webhook events as the Rust crate async-stripe-webhook 1.0.0-rc.8 reads them, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:4c1469bb342e551fe5618ba9f59b8cdbcfcaea87232a348dcaae39e77762cec6",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rs_opentelemetry_sdk",
+  "description": "the traces part of the Rust crate opentelemetry_sdk 0.31, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:5d6750465108e1f89aefa89c9764e941dd23dfae6d6ae84f65937d060758cd58",
+      "yanked": false
+    }
+  ]
+}

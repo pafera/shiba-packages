@@ -1,0 +1,11 @@
+{
+  "name": "rs_tokio",
+  "description": "the API of the Rust crate tokio on threads, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:329afe9e4999d2966c1ea156fc6055d62c23dde3c3f900e6cd59b84b6c3839fd",
+      "yanked": false
+    }
+  ]
+}

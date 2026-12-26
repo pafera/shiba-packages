@@ -1,0 +1,11 @@
+{
+  "name": "rs_plist",
+  "description": "property lists with the API of the Rust crate plist, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:91b07c16f8a69fdbec0ced6ba19ec79563a18e91acded44585619107d496a662",
+      "yanked": false
+    }
+  ]
+}

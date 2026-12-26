@@ -1,0 +1,11 @@
+{
+  "name": "rs_tauri_plugin_single_instance",
+  "description": "the API of the Rust crate tauri-plugin-single-instance: a second start hands over to the first",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:8a8946e07061be818aa91fdb230c0bf6663a3ca9ac64b5e68a38285f6f24613c",
+      "yanked": false
+    }
+  ]
+}

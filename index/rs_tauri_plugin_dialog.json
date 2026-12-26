@@ -1,0 +1,11 @@
+{
+  "name": "rs_tauri_plugin_dialog",
+  "description": "the API of the Rust crate tauri-plugin-dialog: file dialogs and messages",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:18dad76aca63c202cace9d99efaa141393376057b27c1966631747a636e6bc2e",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rs_ring",
+  "description": "the common part of the Rust crate ring over OpenSSL 3, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:e457250300a50915bb2e8258e5cf18d0929b0fca3238bf97704bac8deaa3ab39",
+      "yanked": false
+    }
+  ]
+}

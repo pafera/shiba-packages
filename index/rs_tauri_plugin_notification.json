@@ -1,0 +1,11 @@
+{
+  "name": "rs_tauri_plugin_notification",
+  "description": "the API of the Rust crate tauri-plugin-notification: messages in the system's notification area",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:46e2b34df82e17d8e1c2977935a79336866aa26e604d311d9cd5abca85cde5a7",
+      "yanked": false
+    }
+  ]
+}

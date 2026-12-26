@@ -1,0 +1,11 @@
+{
+  "name": "rs_stripe_client_core",
+  "description": "requests as the Rust crate async-stripe-client-core 1.0.0-rc.8 makes them, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:958c5628582a9dede6ed64d8bacb721bbce7d64b09cb7809a5974225332cb6a4",
+      "yanked": false
+    }
+  ]
+}

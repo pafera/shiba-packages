@@ -1,0 +1,11 @@
+{
+  "name": "rs_md_5",
+  "description": "MD5 with the API of the Rust crate md-5, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:a1342f1e8608ae781e24b97cd16c8b4352979a6280716b7c2d1dd2542593b918",
+      "yanked": false
+    }
+  ]
+}

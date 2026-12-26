@@ -1,0 +1,11 @@
+{
+  "name": "rs_tempfile",
+  "description": "the API of the Rust crate tempfile 3, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:83652498c7c4c5c24a741f844a4aedc2355a4e1a0075e4abf04da9247449fbf0",
+      "yanked": false
+    }
+  ]
+}

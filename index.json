@@ -3,12 +3,12 @@
     {
       "name": "aead",
       "description": "AES-256-GCM and encrypted cookies",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "argon2",
       "description": "Argon2 password hashing with BLAKE2b, in pure shiba",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "audio",
@@ -18,7 +18,7 @@
     {
       "name": "brotli",
       "description": "A brotli (RFC 7932) encoder, in pure shiba",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "cli",
@@ -38,7 +38,7 @@
     {
       "name": "digest",
       "description": "SHA-1, SHA-256, SHA-512, HMAC, SipHash and a constant-time compare",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "exif",
@@ -48,7 +48,7 @@
     {
       "name": "flate",
       "description": "DEFLATE, zlib, gzip, zip and tar, in pure shiba",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "fonts",
@@ -58,7 +58,7 @@
     {
       "name": "html",
       "description": "HTML5 tokenizer and tree builder matching html5ever 0.38",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "html2text",
@@ -98,12 +98,472 @@
     {
       "name": "pdf",
       "description": "PDF reading and text extraction matching the Rust lopdf and pdf-extract crates",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "regex",
       "description": "linear-time regular expressions",
+      "latest": "0.1.1"
+    },
+    {
+      "name": "rs_aho_corasick",
+      "description": "finding many strings at once with the API of the Rust crate aho-corasick, for programs made by `shibac import`",
       "latest": "0.1.0"
+    },
+    {
+      "name": "rs_ammonia",
+      "description": "an HTML filter with the API of the Rust crate ammonia 4, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_anyhow",
+      "description": "the API of the Rust crate anyhow 1, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_apple_native_keyring_store",
+      "description": "the keychain store of the Rust crate apple-native-keyring-store 1, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_argon2",
+      "description": "the Rust crate argon2 with password_hash, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_axum",
+      "description": "the API of the Rust crate axum 0.8 on threads, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_axum_test",
+      "description": "the API of the Rust crate axum-test 20 on threads, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_base64",
+      "description": "the engines of the Rust crate base64, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_bytes",
+      "description": "the API of the Rust crate bytes 1, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_calamine",
+      "description": "the reading API of the Rust crate calamine 0.40 for xlsx files, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_chacha20poly1305",
+      "description": "the API of the Rust crate chacha20poly1305, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_chrono",
+      "description": "dates, times and time zones with the API of the Rust crate chrono, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_chrono_tz",
+      "description": "the zones of the tz database with the API of the Rust crate chrono-tz, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_config",
+      "description": "layered configuration with the API of the Rust crate config, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_cookie",
+      "description": "the API of the Rust crate cookie 0.18, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_deadpool_redis",
+      "description": "the connection pool of the Rust crate deadpool-redis 0.18, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_directories",
+      "description": "the API of the Rust crate directories 5, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_dirs",
+      "description": "the API of the Rust crate dirs 6, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_fancy_regex",
+      "description": "regular expressions with look-around, with the API of the Rust crate fancy-regex, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_form_urlencoded",
+      "description": "the Rust crate form_urlencoded, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_futures",
+      "description": "the API of the Rust crate futures 0.3 on threads, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_getrandom",
+      "description": "the API of the Rust crate getrandom, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_hex",
+      "description": "hexadecimal text with the API of the Rust crate hex, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_hmac",
+      "description": "HMAC with the API of the Rust crate hmac, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_http",
+      "description": "the API of the Rust crate http 1, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_ipnetwork",
+      "description": "IP networks with the API of the Rust crate ipnetwork, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_keyring_core",
+      "description": "the API of the Rust crate keyring-core 1, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_libc",
+      "description": "the process, user and clock calls of the Rust crate libc, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_maud",
+      "description": "the API of the Rust crate maud 0.27, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_maxminddb",
+      "description": "MaxMind DB files (GeoIP2, GeoLite2) with the API of the Rust crate maxminddb, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_md_5",
+      "description": "MD5 with the API of the Rust crate md-5, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_memchr",
+      "description": "byte and substring search with the API of the Rust crate memchr, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_miniserde",
+      "description": "JSON with the API of the Rust crate miniserde, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_mockito",
+      "description": "the API of the Rust crate mockito 1.7 on threads, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_moka",
+      "description": "caches with the API of the Rust crate moka, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_ndarray",
+      "description": "vectors of numbers, with a part of the API of the Rust crate ndarray, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_opentelemetry",
+      "description": "the traces API of the Rust crate opentelemetry 0.31, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_opentelemetry_otlp",
+      "description": "span export over HTTP with the API of the Rust crate opentelemetry-otlp 0.31, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_opentelemetry_sdk",
+      "description": "the traces part of the Rust crate opentelemetry_sdk 0.31, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_percent_encoding",
+      "description": "the Rust crate percent-encoding, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_plist",
+      "description": "property lists with the API of the Rust crate plist, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_portable_pty",
+      "description": "the API of the Rust crate portable-pty 0.8, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_pulldown_cmark",
+      "description": "the Rust crate pulldown-cmark, converted, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_qrcode",
+      "description": "QR codes with the API of the Rust crate qrcode, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_rand",
+      "description": "the API of the Rust crate rand 0.9 and 0.10, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_redis",
+      "description": "the Redis client of the Rust crate redis 0.27, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_regex",
+      "description": "the API of the Rust crate regex, for programs made by `shibac import`",
+      "latest": "0.1.1"
+    },
+    {
+      "name": "rs_reqwest",
+      "description": "the API of the Rust crate reqwest 0.12 on threads, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_ring",
+      "description": "the common part of the Rust crate ring over OpenSSL 3, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_rusqlite",
+      "description": "the API of the Rust crate rusqlite, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_rust_decimal",
+      "description": "the Rust crate rust_decimal, converted, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_scopeguard",
+      "description": "code that runs at the end of a scope, with the API of the Rust crate scopeguard, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_serde",
+      "description": "the traits of the Rust crate serde 1 over std::json, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_sha1",
+      "description": "SHA-1 with the API of the Rust crate sha1, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_sha2",
+      "description": "SHA-256 and SHA-512 with the API of the Rust crate sha2, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_sqlparser",
+      "description": "the Rust crate sqlparser, converted, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_sqlx",
+      "description": "the PostgreSQL side of the Rust crate sqlx 0.9, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_stripe",
+      "description": "the Stripe client of the Rust crate async-stripe 1.0.0-rc.8, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_stripe_checkout",
+      "description": "Checkout Sessions as the Rust crate async-stripe-checkout 1.0.0-rc.8 has them, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_stripe_client_core",
+      "description": "requests as the Rust crate async-stripe-client-core 1.0.0-rc.8 makes them, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_stripe_shared",
+      "description": "the objects of the Rust crate async-stripe-shared 1.0.0-rc.8, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_stripe_types",
+      "description": "the types of the Rust crate async-stripe-types 1.0.0-rc.8, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_stripe_webhook",
+      "description": "webhook events as the Rust crate async-stripe-webhook 1.0.0-rc.8 reads them, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_sysinfo",
+      "description": "processes and the system, with the API of the Rust crate sysinfo, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tauri",
+      "description": "the API of the Rust crate tauri on the system web view, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tauri_plugin_dialog",
+      "description": "the API of the Rust crate tauri-plugin-dialog: file dialogs and messages",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tauri_plugin_notification",
+      "description": "the API of the Rust crate tauri-plugin-notification: messages in the system's notification area",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tauri_plugin_opener",
+      "description": "the API of the Rust crate tauri-plugin-opener: open a URL or a file in its own program",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tauri_plugin_process",
+      "description": "the API of the Rust crate tauri-plugin-process: a page ends or restarts its program",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tauri_plugin_single_instance",
+      "description": "the API of the Rust crate tauri-plugin-single-instance: a second start hands over to the first",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tauri_specta",
+      "description": "the API of the Rust crate tauri-specta that a running program uses, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tempfile",
+      "description": "the API of the Rust crate tempfile 3, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tokio",
+      "description": "the API of the Rust crate tokio on threads, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tokio_postgres",
+      "description": "the PostgreSQL client of the Rust crate tokio-postgres 0.7, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tokio_stream",
+      "description": "the API of the Rust crate tokio-stream 0.1, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tokio_util",
+      "description": "codecs and cancellation tokens of the Rust crate tokio-util 0.7, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_toml",
+      "description": "the API of the Rust crate toml 1, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_totp_rs",
+      "description": "the Rust crate totp-rs, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tower",
+      "description": "the API of the Rust crate tower 0.5 on threads, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tower_http",
+      "description": "the API of the Rust crate tower-http 0.6 on threads, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tracing",
+      "description": "events and levels of the Rust crate tracing 0.1, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tracing_log",
+      "description": "the Rust crate tracing-log 0.2, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tracing_opentelemetry",
+      "description": "the layer of the Rust crate tracing-opentelemetry 0.32, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tracing_subscriber",
+      "description": "the text output of the Rust crate tracing-subscriber 0.3, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_tungstenite",
+      "description": "the API of the Rust crate tungstenite 0.27, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_url",
+      "description": "the API of the Rust crate url 2, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_uuid",
+      "description": "UUIDs with the API of the Rust crate uuid, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_webauthn_rs",
+      "description": "passkeys with the API of the Rust crate webauthn-rs 0.5, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_webauthn_rs_core",
+      "description": "the part of the Rust crate webauthn-rs-core 0.5 that passkeys need, over OpenSSL 3, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_webauthn_rs_proto",
+      "description": "the API of the Rust crate webauthn-rs-proto 0.5, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_zeroize",
+      "description": "wiping secrets from memory with the API of the Rust crate zeroize, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_zip",
+      "description": "ZIP archives with the API of the Rust crate zip, for programs made by `shibac import`",
+      "latest": "0.2.0"
     },
     {
       "name": "sherpa",
@@ -113,7 +573,7 @@
     {
       "name": "sqlite",
       "description": "A safe binding to the system libsqlite3",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "term",
@@ -123,12 +583,12 @@
     {
       "name": "tls",
       "description": "TLS client and server streams over OpenSSL 3",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "toml",
       "description": "TOML 1.1 parser, typed reader, pretty writer and lossless editor",
-      "latest": "0.2.0"
+      "latest": "0.2.1"
     },
     {
       "name": "unicode_width",
@@ -162,8 +622,8 @@
     },
     {
       "name": "webview",
-      "description": "a native window with the system web view in it, driven from plain C: AppKit and WebKit on macOS, WebView2 on Windows",
-      "latest": "0.1.0"
+      "description": "a native window with the system web view in it, driven from plain C: AppKit and WebKit on macOS, WebView2 on Windows, WebKitGTK on Linux",
+      "latest": "0.1.1"
     },
     {
       "name": "yaml",

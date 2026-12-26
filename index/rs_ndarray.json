@@ -1,0 +1,11 @@
+{
+  "name": "rs_ndarray",
+  "description": "vectors of numbers, with a part of the API of the Rust crate ndarray, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:9d8ee93a60a8477cab8a5a70040df052ed68ad678d33c56530d923197eee68c8",
+      "yanked": false
+    }
+  ]
+}

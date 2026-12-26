@@ -1,0 +1,11 @@
+{
+  "name": "rs_tracing_log",
+  "description": "the Rust crate tracing-log 0.2, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:ce670f4f102ee407871d77b00e44b040dc75999b4dd0b00fd40de54b5b4d6c32",
+      "yanked": false
+    }
+  ]
+}

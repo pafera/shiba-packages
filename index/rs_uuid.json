@@ -1,0 +1,11 @@
+{
+  "name": "rs_uuid",
+  "description": "UUIDs with the API of the Rust crate uuid, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:59bbe392df275919cd390bd0a095d85955ef50303e4c62d70f5547a8c5d9c276",
+      "yanked": false
+    }
+  ]
+}

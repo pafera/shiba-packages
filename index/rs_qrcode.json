@@ -1,0 +1,11 @@
+{
+  "name": "rs_qrcode",
+  "description": "QR codes with the API of the Rust crate qrcode, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:8418da94aea67a4bfc06db2c87908e2be4cc8c8936aee53b4011c3e302c617b0",
+      "yanked": false
+    }
+  ]
+}

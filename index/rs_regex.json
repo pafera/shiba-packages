@@ -1,0 +1,11 @@
+{
+  "name": "rs_regex",
+  "description": "the API of the Rust crate regex, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.1",
+      "checksum": "sha256:de9a3f34b3c0fd9701ddf4bf1fac3db97c33006b8839bc6cbf6adcbefaa953e8",
+      "yanked": false
+    }
+  ]
+}

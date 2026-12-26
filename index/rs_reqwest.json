@@ -1,0 +1,11 @@
+{
+  "name": "rs_reqwest",
+  "description": "the API of the Rust crate reqwest 0.12 on threads, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:1631fea7b62e030e48367035bc56cb3f33aef2c1b46a64fce0932de6d19bc944",
+      "yanked": false
+    }
+  ]
+}

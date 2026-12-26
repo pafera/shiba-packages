@@ -1,0 +1,11 @@
+{
+  "name": "rs_fancy_regex",
+  "description": "regular expressions with look-around, with the API of the Rust crate fancy-regex, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:cfcf7a49dbe80dca55593fe867a9f69451c8b0de8e427318a7bd9720e95b48d0",
+      "yanked": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rs_stripe_shared",
+  "description": "the objects of the Rust crate async-stripe-shared 1.0.0-rc.8, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:38ecd73b28a3a02d2aacce4dbd73bc31bd36cf665f305c7c9a3bdca17d7cf172",
+      "yanked": false
+    }
+  ]
+}

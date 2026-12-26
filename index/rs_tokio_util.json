@@ -1,0 +1,11 @@
+{
+  "name": "rs_tokio_util",
+  "description": "codecs and cancellation tokens of the Rust crate tokio-util 0.7, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:9edc8a6de59827f47b9047c0ff1edae8ebfd621fc0006bf801ef6466cf39a210",
+      "yanked": false
+    }
+  ]
+}

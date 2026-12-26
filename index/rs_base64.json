@@ -1,0 +1,11 @@
+{
+  "name": "rs_base64",
+  "description": "the engines of the Rust crate base64, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:c2a040fca1120a18411896ab0dfb98c3aa424a539af6381a99c5e605f78ad4a2",
+      "yanked": false
+    }
+  ]
+}

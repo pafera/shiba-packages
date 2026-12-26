@@ -1,0 +1,11 @@
+{
+  "name": "rs_webauthn_rs",
+  "description": "passkeys with the API of the Rust crate webauthn-rs 0.5, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:ae9f73187328ac5438d02a8a84b39123c7fcafd92d6c86fc77a7e6709789b426",
+      "yanked": false
+    }
+  ]
+}

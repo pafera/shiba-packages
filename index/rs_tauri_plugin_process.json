@@ -1,0 +1,11 @@
+{
+  "name": "rs_tauri_plugin_process",
+  "description": "the API of the Rust crate tauri-plugin-process: a page ends or restarts its program",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:216704162bc43ac183dc5d29b037dab12c9b294bac904280b4ba292082e5ffe9",
+      "yanked": false
+    }
+  ]
+}

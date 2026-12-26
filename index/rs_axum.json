@@ -1,0 +1,11 @@
+{
+  "name": "rs_axum",
+  "description": "the API of the Rust crate axum 0.8 on threads, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:4e5ecc069122e40f6ae6908cfb796b398e387991eef591cf7e37bcad390a4c38",
+      "yanked": false
+    }
+  ]
+}
