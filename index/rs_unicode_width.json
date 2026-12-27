@@ -1,0 +1,11 @@
+{
+  "name": "rs_unicode_width",
+  "description": "the API of the Rust crate unicode-width, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:facee3cfbd1a9f6c570f612dbec6177ca836c8d50c2dc31fac28a4e9a7b88d5e",
+      "yanked": false
+    }
+  ]
+}

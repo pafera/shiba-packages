@@ -1,10 +1,15 @@
 {
   "name": "rs_libc",
-  "description": "the process, user and clock calls of the Rust crate libc, for programs made by `shibac import`",
+  "description": "the process, user, file and clock calls of the Rust crate libc, for programs made by `shibac import`",
   "versions": [
     {
       "version": "0.1.0",
       "checksum": "sha256:49215ef397fea921f5b7d18676e204ed7196889406cecff7f7706495d64d0fbe",
+      "yanked": false
+    },
+    {
+      "version": "0.1.1",
+      "checksum": "sha256:b206beac5691f620162dd499fa662424224a76d24dbf977d7bb180e640771707",
       "yanked": false
     }
   ]
