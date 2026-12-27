@@ -1,0 +1,3 @@
+source = "https://github.com/pafera/shibalang"
+commit = "a96c48f44bc1c4a4889b07872bfb5cd81fd8f7d9"
+path = "packages/rs_reqwest"
