@@ -1,0 +1,3 @@
+source = "https://github.com/pafera/shibalang"
+commit = "b4a711e15b84f74146b35f4dbde14362c237ff87"
+path = "packages/tls"
