@@ -381,6 +381,16 @@
       "latest": "0.1.0"
     },
     {
+      "name": "rs_specta",
+      "description": "types described at run time, as the Rust crate specta does it, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
+      "name": "rs_specta_typescript",
+      "description": "TypeScript for the types of rs_specta, as the Rust crate specta-typescript writes it, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
       "name": "rs_sqlparser",
       "description": "the Rust crate sqlparser, converted, for programs made by `shibac import`",
       "latest": "0.1.0"
@@ -457,8 +467,8 @@
     },
     {
       "name": "rs_tauri_specta",
-      "description": "the API of the Rust crate tauri-specta that a running program uses, for programs made by `shibac import`",
-      "latest": "0.1.0"
+      "description": "the commands and events of a Tauri program and their TypeScript, as the Rust crate tauri-specta has them, for programs made by `shibac import`",
+      "latest": "0.2.0"
     },
     {
       "name": "rs_tempfile",
@@ -593,7 +603,7 @@
     {
       "name": "tls",
       "description": "TLS client and server streams over OpenSSL 3",
-      "latest": "0.1.1"
+      "latest": "0.1.2"
     },
     {
       "name": "toml",
@@ -628,7 +638,7 @@
     {
       "name": "webp",
       "description": "lossy WebP encoder: vendored libwebp 1.3.1, byte-identical to the Rust webp 0.3.1 crate",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "webview",

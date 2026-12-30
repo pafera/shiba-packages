@@ -1,0 +1,11 @@
+{
+  "name": "rs_specta",
+  "description": "types described at run time, as the Rust crate specta does it, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:26de4085f75da2a2e84ee793ee2368fa50ac75054099a16033161eddb205d6be",
+      "yanked": false
+    }
+  ]
+}
