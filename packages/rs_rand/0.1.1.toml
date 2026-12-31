@@ -1,0 +1,3 @@
+source = "https://github.com/pafera/shibalang"
+commit = "e6c5760cc8e67c8b1c723259b8d7a3a1e49825be"
+path = "packages/rs_rand"
