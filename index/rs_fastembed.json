@@ -1,0 +1,11 @@
+{
+  "name": "rs_fastembed",
+  "description": "Text embeddings with ONNX models, with the API of the Rust crate fastembed, for programs made by `shibac import`",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "checksum": "sha256:d6db6549068b0b34a0835078e8c68ce7140b6321cea4d762b6d52162206a4b34",
+      "yanked": false
+    }
+  ]
+}

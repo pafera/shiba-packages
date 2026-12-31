@@ -38,7 +38,7 @@
     {
       "name": "digest",
       "description": "SHA-1, SHA-256, SHA-512, HMAC, SipHash and a constant-time compare",
-      "latest": "0.1.1"
+      "latest": "0.1.2"
     },
     {
       "name": "exif",
@@ -48,7 +48,7 @@
     {
       "name": "flate",
       "description": "DEFLATE, zlib, gzip, zip and tar, in pure shiba",
-      "latest": "0.1.1"
+      "latest": "0.1.2"
     },
     {
       "name": "fonts",
@@ -73,7 +73,7 @@
     {
       "name": "image",
       "description": "image decoding and resizing matching the Rust image crate: PNG, JPEG, GIF, BMP and WebP",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "keyring",
@@ -103,7 +103,7 @@
     {
       "name": "regex",
       "description": "linear-time regular expressions",
-      "latest": "0.1.1"
+      "latest": "0.1.2"
     },
     {
       "name": "rs_aho_corasick",
@@ -198,6 +198,11 @@
     {
       "name": "rs_fancy_regex",
       "description": "regular expressions with look-around, with the API of the Rust crate fancy-regex, for programs made by `shibac import`",
+      "latest": "0.1.1"
+    },
+    {
+      "name": "rs_fastembed",
+      "description": "Text embeddings with ONNX models, with the API of the Rust crate fastembed, for programs made by `shibac import`",
       "latest": "0.1.0"
     },
     {
@@ -328,7 +333,7 @@
     {
       "name": "rs_rand",
       "description": "the API of the Rust crate rand 0.9 and 0.10, for programs made by `shibac import`",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "rs_redis",
@@ -338,7 +343,7 @@
     {
       "name": "rs_regex",
       "description": "the API of the Rust crate regex, for programs made by `shibac import`",
-      "latest": "0.1.1"
+      "latest": "0.1.2"
     },
     {
       "name": "rs_reqwest",
@@ -361,6 +366,11 @@
       "latest": "0.1.0"
     },
     {
+      "name": "rs_rustls",
+      "description": "the crypto provider of the Rust crate rustls, which has nothing to do here, for programs made by `shibac import`",
+      "latest": "0.1.0"
+    },
+    {
       "name": "rs_scopeguard",
       "description": "code that runs at the end of a scope, with the API of the Rust crate scopeguard, for programs made by `shibac import`",
       "latest": "0.1.0"
@@ -377,8 +387,8 @@
     },
     {
       "name": "rs_sha2",
-      "description": "SHA-256 and SHA-512 with the API of the Rust crate sha2, for programs made by `shibac import`",
-      "latest": "0.1.0"
+      "description": "SHA-2 with the API of the Rust crate sha2, for programs made by `shibac import`",
+      "latest": "0.1.1"
     },
     {
       "name": "rs_specta",
@@ -398,7 +408,7 @@
     {
       "name": "rs_sqlx",
       "description": "the PostgreSQL side of the Rust crate sqlx 0.9, for programs made by `shibac import`",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "rs_stripe",
@@ -513,7 +523,7 @@
     {
       "name": "rs_tower_http",
       "description": "the API of the Rust crate tower-http 0.6 on threads, for programs made by `shibac import`",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "rs_tracing",
@@ -553,7 +563,7 @@
     {
       "name": "rs_uuid",
       "description": "UUIDs with the API of the Rust crate uuid, for programs made by `shibac import`",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "rs_webauthn_rs",
@@ -578,7 +588,7 @@
     {
       "name": "rs_zeroize",
       "description": "wiping secrets from memory with the API of the Rust crate zeroize, for programs made by `shibac import`",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "rs_zip",

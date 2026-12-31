@@ -6,6 +6,11 @@
       "version": "0.1.0",
       "checksum": "sha256:eebbe208a0dbf2b0537f8b16dff307987e280f2a90c0d77df77377e22e4d1074",
       "yanked": false
+    },
+    {
+      "version": "0.1.1",
+      "checksum": "sha256:c1c7b26f168b24605200f560eb45cc28b0ab57cbc60d257c14292209c01ddde8",
+      "yanked": false
     }
   ]
 }
