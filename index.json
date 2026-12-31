@@ -448,7 +448,7 @@
     {
       "name": "rs_tauri",
       "description": "the API of the Rust crate tauri on the system web view, for programs made by `shibac import`",
-      "latest": "0.1.0"
+      "latest": "0.1.1"
     },
     {
       "name": "rs_tauri_plugin_dialog",
@@ -653,7 +653,7 @@
     {
       "name": "webview",
       "description": "a native window with the system web view in it, driven from plain C: AppKit and WebKit on macOS, WebView2 on Windows, WebKitGTK on Linux",
-      "latest": "0.1.1"
+      "latest": "0.1.2"
     },
     {
       "name": "yaml",
