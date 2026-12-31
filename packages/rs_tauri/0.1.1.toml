@@ -1,0 +1,3 @@
+source = "https://github.com/pafera/shibalang"
+commit = "cc9aba5fede2bfb65cc3b739d5b86f8d355e41b5"
+path = "packages/rs_tauri"
