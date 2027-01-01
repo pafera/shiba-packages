@@ -653,7 +653,7 @@
     {
       "name": "webview",
       "description": "a native window with the system web view in it, driven from plain C: AppKit and WebKit on macOS, WebView2 on Windows, WebKitGTK on Linux",
-      "latest": "0.1.2"
+      "latest": "0.1.3"
     },
     {
       "name": "yaml",
